@@ -21,7 +21,8 @@ jobs:
           - ci-images-client
           - fdroidclient
           - fdroiddata
-          - f-droid.org-transparency-log
+          # disable for now as this exceeds github free tier quotas
+          # - f-droid.org-transparency-log
           - fdroidserver
           - fdroid-website
           - gradle-transparency-log
